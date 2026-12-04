@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg-net" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060b19"/>
+      <stop offset="55%" stop-color="#0b152c"/>
+      <stop offset="100%" stop-color="#071022"/>
+    </linearGradient>
+    <radialGradient id="glow-net-1" cx="0.3" cy="0.35" r="0.55">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-net-2" cx="0.72" cy="0.62" r="0.5">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line-grad" x1="120" y1="100" x2="680" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="soft-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-net)"/>
+  <rect width="800" height="450" fill="url(#glow-net-1)"/>
+  <rect width="800" height="450" fill="url(#glow-net-2)"/>
+  <!-- Subtle perspective grid -->
+  <g stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 90 H800 M0 180 H800 M0 270 H800 M0 360 H800"/>
+    <path d="M100 0 V450 M200 0 V450 M300 0 V450 M400 0 V450 M500 0 V450 M600 0 V450 M700 0 V450"/>
+  </g>
+  <!-- Orbital rings -->
+  <ellipse cx="400" cy="225" rx="250" ry="120" stroke="#22d3ee" stroke-opacity="0.18" stroke-dasharray="6 6"/>
+  <ellipse cx="400" cy="225" rx="170" ry="82" stroke="#818cf8" stroke-opacity="0.24"/>
+  <!-- Network Mesh Connections -->
+  <g stroke="url(#line-grad)" stroke-width="2" stroke-opacity="0.7">
+    <path d="M160 150 L290 110 L410 215 L250 300 Z"/>
+    <path d="M290 110 L515 125 L645 205 L540 330 L410 215"/>
+    <path d="M250 300 L410 215 L540 330"/>
+    <path d="M160 150 L410 215 L645 205"/>
+  </g>
+  <!-- Data Packets -->
+  <g filter="url(#soft-glow)">
+    <circle cx="160" cy="150" r="10" fill="#0b1120" stroke="#22d3ee" stroke-width="3"/>
+    <circle cx="290" cy="110" r="12" fill="#0b1120" stroke="#818cf8" stroke-width="3"/>
+    <circle cx="410" cy="215" r="18" fill="#0b1120" stroke="#22d3ee" stroke-width="4"/>
+    <circle cx="410" cy="215" r="6" fill="#22d3ee"/>
+    <circle cx="515" cy="125" r="11" fill="#0b1120" stroke="#34d399" stroke-width="3"/>
+    <circle cx="645" cy="205" r="13" fill="#0b1120" stroke="#22d3ee" stroke-width="3"/>
+    <circle cx="540" cy="330" r="11" fill="#0b1120" stroke="#818cf8" stroke-width="3"/>
+    <circle cx="250" cy="300" r="12" fill="#0b1120" stroke="#34d399" stroke-width="3"/>
+  </g>
+  <!-- Floating UI cards -->
+  <rect x="65" y="46" width="160" height="54" rx="10" fill="#0b1224" fill-opacity="0.88" stroke="#22d3ee" stroke-opacity="0.35"/>
+  <rect x="82" y="62" width="68" height="7" rx="3.5" fill="#22d3ee" fill-opacity="0.85"/>
+  <rect x="82" y="77" width="118" height="6" rx="3" fill="#94a3b8" fill-opacity="0.45"/>
+
+  <rect x="560" y="54" width="175" height="62" rx="10" fill="#0b1224" fill-opacity="0.88" stroke="#818cf8" stroke-opacity="0.4"/>
+  <rect x="578" y="72" width="84" height="7" rx="3.5" fill="#818cf8" fill-opacity="0.9"/>
+  <rect x="578" y="88" width="132" height="6" rx="3" fill="#94a3b8" fill-opacity="0.45"/>
+</svg>

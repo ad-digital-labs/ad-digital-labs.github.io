@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg-hw" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="50%" stop-color="#0e1629"/>
+      <stop offset="100%" stop-color="#060c1a"/>
+    </linearGradient>
+    <radialGradient id="glow-hw" cx="0.5" cy="0.5" r="0.55">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#22d3ee" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#050914" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="chip-border" x1="250" y1="90" x2="550" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-hw)"/>
+  <rect width="800" height="450" fill="url(#glow-hw)"/>
+  <!-- PCB Circuit Traces -->
+  <g stroke="#22d3ee" stroke-opacity="0.32" stroke-width="2" stroke-linecap="round">
+    <path d="M90 155 H250"/>
+    <path d="M70 195 H250"/>
+    <path d="M110 235 H250"/>
+    <path d="M80 275 H250"/>
+    <path d="M550 155 H710"/>
+    <path d="M550 195 H730"/>
+    <path d="M550 235 H690"/>
+    <path d="M550 275 H720"/>
+    <path d="M330 40 V105"/>
+    <path d="M375 30 V105"/>
+    <path d="M425 30 V105"/>
+    <path d="M470 40 V105"/>
+    <path d="M330 345 V410"/>
+    <path d="M375 345 V420"/>
+    <path d="M425 345 V420"/>
+    <path d="M470 345 V410"/>
+  </g>
+  <!-- Trace Terminals -->
+  <g fill="#22d3ee">
+    <circle cx="90" cy="155" r="4"/>
+    <circle cx="70" cy="195" r="4"/>
+    <circle cx="110" cy="235" r="4"/>
+    <circle cx="80" cy="275" r="4"/>
+    <circle cx="710" cy="155" r="4"/>
+    <circle cx="730" cy="195" r="4"/>
+    <circle cx="690" cy="235" r="4"/>
+    <circle cx="720" cy="275" r="4"/>
+  </g>
+  <!-- Neural Silicon Processor Die -->
+  <rect x="250" y="105" width="300" height="240" rx="22" fill="#0b1223" stroke="url(#chip-border)" stroke-width="2.5"/>
+  <rect x="274" y="128" width="252" height="194" rx="14" fill="#070d1b" stroke="#94a3b8" stroke-opacity="0.22"/>
+  <!-- Compute Cores Matrix -->
+  <g fill="#121d38" stroke="#22d3ee" stroke-opacity="0.45">
+    <rect x="296" y="148" width="60" height="44" rx="6"/>
+    <rect x="370" y="148" width="60" height="44" rx="6"/>
+    <rect x="444" y="148" width="60" height="44" rx="6"/>
+    <rect x="296" y="204" width="60" height="44" rx="6"/>
+    <rect x="370" y="204" width="60" height="44" rx="6" fill="#17254a" stroke="#818cf8" stroke-width="1.8"/>
+    <rect x="444" y="204" width="60" height="44" rx="6"/>
+    <rect x="296" y="260" width="60" height="44" rx="6"/>
+    <rect x="370" y="260" width="60" height="44" rx="6"/>
+    <rect x="444" y="260" width="60" height="44" rx="6"/>
+  </g>
+  <!-- Core Accent Indicators -->
+  <rect x="385" y="220" width="30" height="12" rx="4" fill="#22d3ee"/>
+  <circle cx="326" cy="170" r="5" fill="#818cf8"/>
+  <circle cx="474" cy="170" r="5" fill="#34d399"/>
+  <circle cx="326" cy="282" r="5" fill="#34d399"/>
+  <circle cx="474" cy="282" r="5" fill="#22d3ee"/>
+</svg>
