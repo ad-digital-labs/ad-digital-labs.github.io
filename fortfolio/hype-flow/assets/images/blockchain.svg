@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg-chain" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="50%" stop-color="#0d1730"/>
+      <stop offset="100%" stop-color="#060c1a"/>
+    </linearGradient>
+    <radialGradient id="glow-chain" cx="0.5" cy="0.5" r="0.55">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#22d3ee" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#050914" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="block-stroke" x1="150" y1="120" x2="650" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="50%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-chain)"/>
+  <rect width="800" height="450" fill="url(#glow-chain)"/>
+  <g stroke="#94a3b8" stroke-opacity="0.07">
+    <path d="M0 90 H800 M0 180 H800 M0 270 H800 M0 360 H800"/>
+    <path d="M100 0 V450 M200 0 V450 M300 0 V450 M400 0 V450 M500 0 V450 M600 0 V450 M700 0 V450"/>
+  </g>
+  <!-- Chain Links -->
+  <path d="M190 225 H610" stroke="url(#block-stroke)" stroke-width="3" stroke-dasharray="8 6"/>
+  <!-- Block 1 -->
+  <g transform="translate(115, 160)">
+    <polygon points="65,0 130,36 130,104 65,140 0,104 0,36" fill="#0b1326" stroke="#fbbf24" stroke-width="2.5"/>
+    <polygon points="65,18 112,44 112,96 65,122 18,96 18,44" fill="#101c38" stroke="#fbbf24" stroke-opacity="0.4"/>
+    <circle cx="65" cy="70" r="10" fill="#fbbf24"/>
+  </g>
+  <!-- Block 2 (Center) -->
+  <g transform="translate(325, 135)">
+    <polygon points="75,0 150,42 150,126 75,168 0,126 0,42" fill="#0b142a" stroke="#22d3ee" stroke-width="3"/>
+    <polygon points="75,20 130,52 130,116 75,148 20,116 20,52" fill="#112040" stroke="#22d3ee" stroke-opacity="0.5"/>
+    <path d="M75 56 V112 M47 84 H103" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- Block 3 -->
+  <g transform="translate(555, 160)">
+    <polygon points="65,0 130,36 130,104 65,140 0,104 0,36" fill="#0b1326" stroke="#818cf8" stroke-width="2.5"/>
+    <polygon points="65,18 112,44 112,96 65,122 18,96 18,44" fill="#101c38" stroke="#818cf8" stroke-opacity="0.4"/>
+    <circle cx="65" cy="70" r="10" fill="#818cf8"/>
+  </g>
+</svg>

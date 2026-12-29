@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg-cyber" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#040811"/>
+      <stop offset="55%" stop-color="#071923"/>
+      <stop offset="100%" stop-color="#050b16"/>
+    </linearGradient>
+    <radialGradient id="glow-cyber" cx="0.5" cy="0.48" r="0.52">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#f43f5e" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#040811" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shield-stroke" x1="280" y1="80" x2="520" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-cyber)"/>
+  <rect width="800" height="450" fill="url(#glow-cyber)"/>
+  <!-- Threat Radar Rings -->
+  <circle cx="400" cy="225" r="175" stroke="#34d399" stroke-opacity="0.15" stroke-dasharray="5 7"/>
+  <circle cx="400" cy="225" r="130" stroke="#22d3ee" stroke-opacity="0.2"/>
+  <!-- Intercept Vectors -->
+  <g stroke="#f43f5e" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="6 5">
+    <path d="M90 110 L275 180"/>
+    <path d="M110 340 L285 265"/>
+    <path d="M710 120 L525 185"/>
+    <path d="M690 335 L515 265"/>
+  </g>
+  <circle cx="90" cy="110" r="6" fill="#f43f5e"/>
+  <circle cx="110" cy="340" r="6" fill="#f43f5e"/>
+  <circle cx="710" cy="120" r="6" fill="#f43f5e"/>
+  <circle cx="690" cy="335" r="6" fill="#f43f5e"/>
+  <!-- Defense Shield -->
+  <path d="M400 84 L505 126 V218 C505 288 458 344 400 368 C342 344 295 288 295 218 V126 Z"
+        fill="#071320" fill-opacity="0.95" stroke="url(#shield-stroke)" stroke-width="3"/>
+  <path d="M400 118 L474 148 V215 C474 267 441 308 400 328 C359 308 326 267 326 215 V148 Z"
+        fill="#0b1d2e" stroke="#34d399" stroke-opacity="0.4" stroke-width="1.5"/>
+  <!-- Verified Lock -->
+  <rect x="372" y="210" width="56" height="46" rx="8" fill="#06101b" stroke="#34d399" stroke-width="2.5"/>
+  <path d="M382 210 V194 C382 183 390 175 400 175 C410 175 418 183 418 194 V210" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="400" cy="233" r="5" fill="#34d399"/>
+</svg>

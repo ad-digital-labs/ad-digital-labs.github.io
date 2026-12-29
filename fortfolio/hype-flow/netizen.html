@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netizen | trend-connect</title>
+  <meta name="description" content="Netizen news: breakout new faces and highest-viewed videos on TikTok, YouTube, Twitch, and digital creator culture on trend-connect." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="signal-bar" role="region" aria-label="Live IT and AI signals">
+    <div class="container signal-bar__inner">
+      <span class="signal-badge"><span class="pulse-dot"></span>Netizen Desk</span>
+      <div class="signal-ticker">
+        <div class="signal-track">
+          <span class="signal-item"><span class="signal-tag">[TIKTOK]</span> New tech &amp; hardware creators pass 180M monthly Shorts views</span>
+          <span class="signal-item"><span class="signal-tag">[YOUTUBE]</span> Multi-creator tech durability challenge hits 95M views in 72h</span>
+          <span class="signal-item"><span class="signal-tag">[STREAMS]</span> Rising live coders &amp; scam-baiters pull 40k+ concurrent viewers</span>
+          <span class="signal-item"><span class="signal-tag">[TIKTOK]</span> New tech &amp; hardware creators pass 180M monthly Shorts views</span>
+          <span class="signal-item"><span class="signal-tag">[YOUTUBE]</span> Multi-creator tech durability challenge hits 95M views in 72h</span>
+          <span class="signal-item"><span class="signal-tag">[STREAMS]</span> Rising live coders &amp; scam-baiters pull 40k+ concurrent viewers</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="trend-connect home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M4 12H9L12 5L15 19L18 12H20" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">trend<span class="accent">-connect</span></span>
+          <span class="brand-sub">IT · AI · Cyber Dispatch</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Toggle navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <nav class="nav-links" data-nav-links aria-label="Primary sections">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="netizen.html" class="nav-link is-active">Netizen</a>
+        <a href="gadgets.html" class="nav-link">Gadgets &amp; Equipment</a>
+        <a href="ai-news.html" class="nav-link">AI News &amp; Updates</a>
+        <a href="blockchain.html" class="nav-link">Blockchain</a>
+        <a href="cybersecurity.html" class="nav-link">Cybersecurity</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="sub-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Netizen</span>
+        </div>
+        <div class="sub-hero__card">
+          <div>
+            <div class="eyebrow">Subsection 01 // Viral Creators &amp; Online Culture</div>
+            <h1 class="hero-title">Netizen: <span class="gradient-text">New Faces &amp; Highest-Viewed</span></h1>
+            <p class="hero-lead">
+              Spotlighting breakout creators, highest-viewed viral videos, and fast-rising tech faces across TikTok, YouTube, Reels, and live streaming platforms.
+            </p>
+            <div class="sub-metrics">
+              <div class="metric-chip">Active Focus: <strong>TikTok &amp; YouTube Charts</strong></div>
+              <div class="metric-chip">Desk Output: <strong id="dispatch-count">5 dispatches</strong></div>
+            </div>
+          </div>
+          <div class="sub-hero__visual">
+            <img src="assets/images/netizen.svg" alt="Netizen network graph illustration" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="controls-bar">
+          <div id="topic-filters" class="filter-pills" role="group" aria-label="Filter Netizen topics"></div>
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="topic-search" class="search-input" type="search" placeholder="Search TikTok, YouTube, new faces..." aria-label="Search Netizen dispatches" />
+          </div>
+        </div>
+
+        <div id="subsection-articles" class="articles-grid" data-section-key="netizen"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="reader-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-heading">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span class="tag-chip" data-modal-tag>Category</span>
+          <h2 id="modal-heading" class="modal-title" data-modal-title>Article Title</h2>
+        </div>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close reader modal">✕</button>
+      </div>
+      <div class="modal-meta" data-modal-meta></div>
+      <div class="modal-body" data-modal-body></div>
+      <div class="modal-takeaways" data-modal-takeaways>
+        <h4>Key Technical Takeaways</h4>
+        <ul></ul>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M4 12H9L12 5L15 19L18 12H20" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-title">trend<span class="accent">-connect</span></span>
+              <span class="brand-sub">IT · AI · Cyber Dispatch</span>
+            </span>
+          </a>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; max-width: 38ch; margin-top: 0.9rem;">
+            Independent technology journalism covering netizen culture, hardware engineering, AI systems, blockchain, and cybersecurity.
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-title">Subsections</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Main Page</a></li>
+            <li><a href="gadgets.html">Gadgets &amp; Equipment</a></li>
+            <li><a href="ai-news.html">AI News &amp; Updates</a></li>
+            <li><a href="blockchain.html">Blockchain</a></li>
+            <li><a href="cybersecurity.html">Cybersecurity</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Daily Signal Digest</h3>
+          <p style="color: var(--text-secondary); font-size: 0.88rem; margin: 0;">
+            Receive one concise IT &amp; AI briefing every morning. Zero noise.
+          </p>
+          <form class="newsletter-form" data-newsletter-form>
+            <input type="email" placeholder="engineer@domain.dev" aria-label="Email address" required />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+          <div class="form-status" data-form-status aria-live="polite"></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 trend-connect · Netizen Subsection</span>
+        <a href="index.html" class="link-arrow">← Back to Main Page</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
